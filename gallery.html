@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Gallery | GTN Engineering (India) Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="glass-canvas page-gallery">
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <!-- <a href="mailto:marketing@gtnindustries.com" class="top-strip-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          marketing@gtnindustries.com
+        </a> -->
+        <span class="top-strip-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          GTN Engineering India Ltd (Corporate Office), Plot No. 29, Nagarjuna Hills, Panjagutta, Hyderabad 500082, Telangana, INDIA
+        </span>
+      </div>
+      <a href="tel:+914043407777" class="top-strip-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        +91 40 4340 7777
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/logos/gtn_logo.jpeg" alt="GTN Industries Group Logo" />
+        <div class="brand-subtitle">
+          <strong>GTN Engineering (India) Ltd.</strong>
+          <span>Fibre Thru' Fashion</span>
+        </div>
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="raw-material.html">Raw Material</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="gallery.html" class="active">Our Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="assets/docs/GTN_Grey_Yarn_Brochure.pdf" target="_blank" class="nav-cta">Brochure PDF</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <img src="assets/facilities/process_coner_hall.jpg" alt="GTN Production Floor Gallery" class="page-banner-bg" />
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-inner">
+      <h1>Gallery</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Our Gallery</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Inside Our Plants</span>
+        <h2 class="section-title">Featured <span>Gallery</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-lead">
+          Explore our spinning floors, automated winding lines, quality control labs, and vertically integrated production units. Click any photograph to view full screen.
+        </p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="featured">Featured 6 Gallery</button>
+        <button class="filter-btn" data-filter="machinery">Spinning &amp; Winding</button>
+        <button class="filter-btn" data-filter="quality">QC Lab &amp; Despatch</button>
+        <button class="filter-btn" data-filter="campuses">Plant Campuses</button>
+      </div>
+
+      <!-- Gallery Grid (Primary 6 Specified Images First!) -->
+      <div class="gallery-grid">
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_1.jpg" alt="Finished Grey Yarn Cones & Winding Hall" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Finished Yarn Cones &amp; Winding Hall</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_2.jpg" alt="High-Speed Speed Frame & Spinning Line" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Automated Speed Frame Line</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_3.jpg" alt="Muratec Process Coner & Winding Unit" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Precision Autoconer &amp; Winding Line</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_4.jpg" alt="Sliver Cans & Preparatory Spinning Section" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Sliver Cans &amp; Carding Floor</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_5.jpg" alt="High-Speed Combing & Lap Preparation" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Rieter / LMW Combing Operations</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="featured">
+          <img src="assets/gallery/gallery_6.jpg" alt="Draw Frame & Sliver Processing Hall" />
+          <figcaption class="gallery-caption">
+            <span>Featured Gallery</span>
+            <h4>Draw Frame &amp; Preparatory Processing</h4>
+          </figcaption>
+        </figure>
+
+        <!-- Additional Machinery, QC & Campus Photos -->
+        <figure class="gallery-item" data-category="machinery">
+          <img src="assets/facilities/blow_room_1.jpg" alt="Truetzschler Blow Room with Blendomat" />
+          <figcaption class="gallery-caption">
+            <span>Spinning &amp; Winding</span>
+            <h4>Truetzschler Blow Room with Blendomat</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="machinery">
+          <img src="assets/facilities/truetzschler_carding.jpg" alt="Truetzschler Carding Line" />
+          <figcaption class="gallery-caption">
+            <span>Spinning &amp; Winding</span>
+            <h4>Truetzschler Carding Section</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="machinery">
+          <img src="assets/facilities/muratec_nagpur.jpg" alt="Muratec Link Coner Nagpur Unit" />
+          <figcaption class="gallery-caption">
+            <span>Spinning &amp; Winding</span>
+            <h4>Muratec Link Coner &mdash; Nagpur Unit</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="quality">
+          <img src="assets/facilities/qc_lab_medak.jpg" alt="Medak Spinning Unit QC Lab" />
+          <figcaption class="gallery-caption">
+            <span>QC Lab &amp; Despatch</span>
+            <h4>Medak Spinning Unit &mdash; QC Lab</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="quality">
+          <img src="assets/facilities/uster_classimat.jpg" alt="Uster Classimat Quantum Testing" />
+          <figcaption class="gallery-caption">
+            <span>QC Lab &amp; Despatch</span>
+            <h4>Uster Classimat Quantum Testing</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="quality">
+          <img src="assets/facilities/yarn_despatch.jpg" alt="Yarn Cartons Ready for Despatch" />
+          <figcaption class="gallery-caption">
+            <span>QC Lab &amp; Despatch</span>
+            <h4>Export Cartons Ready for Despatch</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="campuses">
+          <img src="assets/facilities/unit_chitkul_hyderabad.jpg" alt="Chitkul Spinning & Doubling Units" />
+          <figcaption class="gallery-caption">
+            <span>Plant Campuses</span>
+            <h4>Chitkul Unit &mdash; Hyderabad Region</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="campuses">
+          <img src="assets/facilities/unit_baramati.jpg" alt="Baramati Spinning Unit" />
+          <figcaption class="gallery-caption">
+            <span>Plant Campuses</span>
+            <h4>Baramati Unit &mdash; Maharashtra</h4>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="campuses">
+          <img src="assets/facilities/unit_nagpur.jpg" alt="Nagpur Spinning Unit" />
+          <figcaption class="gallery-caption">
+            <span>Plant Campuses</span>
+            <h4>Nagpur Unit &mdash; Maharashtra</h4>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-bar">
+        <div>
+          <span id="lightboxCat" style="font-size:0.8rem; color:#fbbf24; font-weight:700; text-transform:uppercase;"></span>
+          <h4 id="lightboxTitle" style="font-size:1.1rem; margin-top:2px;"></h4>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <p style="font-size:0.92rem; color:#9ca3af;">Crafting excellence from the world's finest cotton—delivering precision, innovation, and sustainability across grey yarns, gassed yarns, socks, and lifestyle garments.</p>
+          <div class="social-row" style="justify-content:flex-start;">
+            <a href="contact.html" class="social-pill" style="background:rgba(255,255,255,0.08); color:#fff;">f</a>
+            <a href="contact.html" class="social-pill" style="background:rgba(255,255,255,0.08); color:#fff;">X</a>
+            <a href="contact.html" class="social-pill" style="background:rgba(255,255,255,0.08); color:#fff;">in</a>
+            <a href="contact.html" class="social-pill" style="background:rgba(255,255,255,0.08); color:#fff;">IG</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="raw-material.html">Raw Material</a></li>
+            <li><a href="sustainability.html">Sustainability</a></li>
+            <li><a href="gallery.html">Our Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html#grey-yarns">Grey &amp; Twisted Yarn</a></li>
+            <li><a href="products.html#garments">Garments</a></li>
+            <li><a href="products.html#cotstyle">Socks &amp; Cotstyle</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Official Info</h4>
+          <div class="footer-info-item" style="margin-bottom:10px;"><span>&raquo; GTN Engineering India Ltd (Corporate Office), Plot No. 29, Nagarjuna Hills, Panjagutta, Hyderabad 500082, Telangana, INDIA</span></div>
+          <div class="footer-info-item" style="margin-bottom:10px;"><a href="tel:+914043407777">&raquo; +91 40 4340 7777</a></div>
+          <div class="footer-info-item"><a href="mailto:marketing@gtnindustries.com">&raquo; marketing@gtnindustries.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GTN Engineering (India) Limited &mdash; GTN Industries Group.</span>
+        <span>Project: GTN update_2</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
